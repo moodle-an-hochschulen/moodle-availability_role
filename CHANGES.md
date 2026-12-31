@@ -4,6 +4,10 @@ moodle-availability_role
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.1-r6
 
 * 2026-11-14 - Improvement: Document that a condition on the not-logged-in role intentionally applies to users who are logged in with the site guest account as well.
